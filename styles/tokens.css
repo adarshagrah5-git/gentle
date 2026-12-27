@@ -1,0 +1,116 @@
+/* Gentle — Soothing Botanical Green & Frosted Glass Design Tokens */
+:root {
+  /* Surfaces (cool-calm sage mist & translucent glass) */
+  --bg: #eef5f0;
+  --bg-elevated: #e3eee7;
+  --surface: rgba(252, 255, 253, 0.72);
+  --surface-solid: #f9fcfa;
+  --surface-soft: rgba(235, 245, 239, 0.62);
+  --surface-tint: rgba(217, 234, 224, 0.72);
+  --glass: rgba(244, 250, 246, 0.68);
+  --glass-strong: rgba(250, 254, 251, 0.80);
+  --glass-toast: rgba(246, 252, 248, 0.76);
+  --glass-border: rgba(255, 255, 255, 0.72);
+  --glass-blur: blur(18px) saturate(155%);
+  --glass-blur-sm: blur(12px) saturate(140%);
+
+  /* Ink (deep soothing pine-slate) */
+  --ink: #1a2922;
+  --ink-secondary: #435b50;
+  --ink-muted: #698075;
+  --ink-faint: #92a69c;
+
+  /* Botanical Green Palette (keeping semantic token names for clean compatibility) */
+  --clay: #2f7257;        /* Primary soothing eucalyptus green */
+  --clay-deep: #215741;   /* Deep forest sage */
+  --clay-soft: rgba(47, 114, 87, 0.12);
+
+  --sage: #4a8f72;        /* Calm fern green */
+  --sage-deep: #2f6b52;
+  --sage-soft: rgba(74, 143, 114, 0.14);
+
+  --marigold: #6f8f54;    /* Gentle matcha / moss olive */
+  --marigold-soft: rgba(126, 163, 95, 0.15);
+
+  --rose: #5a8c8a;        /* Soft seafoam-teal for subtle playful variety */
+  --rose-soft: rgba(90, 140, 138, 0.14);
+
+  --sky: #477e86;         /* Mist teal-blue for hydration/calm */
+  --sky-soft: rgba(71, 126, 134, 0.14);
+
+  --danger-ink: #8f4747;
+  --danger-soft: rgba(181, 98, 98, 0.14);
+
+  /* Borders & Layered Soft Shadows */
+  --border: rgba(34, 72, 55, 0.10);
+  --border-strong: rgba(34, 72, 55, 0.18);
+  --inner-glow: inset 0 1px 0 rgba(255, 255, 255, 0.78);
+  --shadow-sm: 0 4px 18px rgba(24, 58, 43, 0.06), var(--inner-glow);
+  --shadow-md: 0 12px 34px rgba(24, 58, 43, 0.09), var(--inner-glow);
+  --shadow-lg: 0 24px 60px rgba(18, 46, 34, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+
+  /* Radii */
+  --r-xs: 10px;
+  --r-sm: 15px;
+  --r-md: 22px;
+  --r-lg: 28px;
+  --r-pill: 999px;
+
+  /* Fonts */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Plus Jakarta Sans', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 0.28s;
+
+  /* Layout */
+  --sidebar-w: 244px;
+  --bottom-nav-h: 70px;
+  --content-max: 1020px;
+}
+
+[data-theme='dark'] {
+  --bg: #0f1713;
+  --bg-elevated: #15201b;
+  --surface: rgba(24, 37, 31, 0.68);
+  --surface-solid: #18251f;
+  --surface-soft: rgba(31, 47, 40, 0.60);
+  --surface-tint: rgba(41, 61, 52, 0.72);
+  --glass: rgba(18, 28, 23, 0.72);
+  --glass-strong: rgba(22, 34, 28, 0.84);
+  --glass-toast: rgba(24, 38, 32, 0.80);
+  --glass-border: rgba(164, 214, 189, 0.14);
+
+  --ink: #e8f3ec;
+  --ink-secondary: #b7ccc0;
+  --ink-muted: #849d90;
+  --ink-faint: #587064;
+
+  --clay: #6bc09a;
+  --clay-deep: #8ad3b1;
+  --clay-soft: rgba(107, 192, 154, 0.15);
+
+  --sage: #7cc4a2;
+  --sage-deep: #9ad4b8;
+  --sage-soft: rgba(124, 196, 162, 0.15);
+
+  --marigold: #9fc27a;
+  --marigold-soft: rgba(159, 194, 122, 0.15);
+
+  --rose: #79b8b4;
+  --rose-soft: rgba(121, 184, 180, 0.15);
+
+  --sky: #7bb4bf;
+  --sky-soft: rgba(123, 180, 191, 0.15);
+
+  --danger-ink: #ebb0b0;
+  --danger-soft: rgba(212, 118, 118, 0.18);
+
+  --border: rgba(173, 219, 196, 0.10);
+  --border-strong: rgba(173, 219, 196, 0.18);
+  --inner-glow: inset 0 1px 0 rgba(205, 240, 222, 0.08);
+  --shadow-sm: 0 4px 18px rgba(0, 0, 0, 0.30), var(--inner-glow);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.40), var(--inner-glow);
+  --shadow-lg: 0 26px 64px rgba(0, 0, 0, 0.56), inset 0 1px 0 rgba(205, 240, 222, 0.12);
+}

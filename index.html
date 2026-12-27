@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>Gentle — A Little Care, in Your Digital World | Digital Wellbeing Companion</title>
+  <meta name="description" content="Gentle is a calm, motherly-inspired AI digital wellbeing companion in natural Hinglish, Hindi, and English. Build healthier phone habits with thoughtful breaks, focus timers, and privacy-first tracking — without app blocking or guilt." />
+  <meta name="keywords" content="digital wellbeing, screen time tracker, mindful phone habits, Hinglish wellbeing app, breathing exercises, gentle focus timer, wellness companion, Android PWA" />
+  <meta name="author" content="Gentle" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2F6F55" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#111915" media="(prefers-color-scheme: dark)" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Gentle" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Gentle" />
+  <meta property="og:title" content="Gentle — A Little Care, in Your Digital World" />
+  <meta property="og:description" content="Develop a healthier relationship with your phone through gentle reminders, tiny wellbeing moments, and calm local-first tracking in natural Hinglish." />
+  <meta property="og:image" content="./assets/icon.svg" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Gentle — Digital Wellbeing Companion" />
+  <meta name="twitter:description" content="Care before control. A soothing Hinglish digital wellbeing companion with breathing breaks, focus timer, and privacy-by-default tracking." />
+  <meta name="twitter:image" content="./assets/icon.svg" />
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/base.css" />
+  <link rel="stylesheet" href="./styles/components.css" />
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Gentle",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "Web, Android",
+    "inLanguage": ["en-IN", "hi-IN"],
+    "description": "A soothing, motherly-inspired digital wellbeing companion in natural Hinglish, Hindi, and English. Local-first screen-time awareness, gentle reminders, focus timer, and tiny breathing moments without app blocking.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <div id="app"></div>
+  <div id="toast-root" class="toast-stack" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <div id="onboarding-root"></div>
+  <noscript>
+    <main style="padding:2rem; font-family:sans-serif; max-width:600px; margin:auto; color:#1D2B24;">
+      <h1>Gentle — A Little Care, in Your Digital World</h1>
+      <p>Gentle is a calm, privacy-first digital wellbeing companion designed in natural Hinglish, Hindi, and English. Please enable JavaScript to use the interactive companion, breathing breaks, focus timer, and local-only tracking.</p>
+    </main>
+  </noscript>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
